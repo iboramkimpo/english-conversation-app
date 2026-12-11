@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "at-the-airport",
+    "title_en": "At the Airport",
+    "title_ko": "공항에서",
+    "category": "Travel & Transport",
+    "order_no": 1
+  },
+  {
+    "slug": "at-the-hotel",
+    "title_en": "At the Hotel",
+    "title_ko": "호텔에서",
+    "category": "Travel & Transport",
+    "order_no": 2
+  },
+  {
+    "slug": "taxi-directions",
+    "title_en": "Taxi & Directions",
+    "title_ko": "택시와 길 찾기",
+    "category": "Travel & Transport",
+    "order_no": 3
+  },
+  {
+    "slug": "at-the-train-station",
+    "title_en": "At the Train Station",
+    "title_ko": "기차역에서",
+    "category": "Travel & Transport",
+    "order_no": 4
+  },
+  {
+    "slug": "renting-a-car",
+    "title_en": "Renting a Car",
+    "title_ko": "자동차 빌리기",
+    "category": "Travel & Transport",
+    "order_no": 5
+  },
+  {
+    "slug": "immigration-customs",
+    "title_en": "Immigration & Customs",
+    "title_ko": "입국 심사와 세관",
+    "category": "Travel & Transport",
+    "order_no": 6
+  },
+  {
+    "slug": "at-a-restaurant",
+    "title_en": "At a Restaurant",
+    "title_ko": "식당에서",
+    "category": "Food & Shopping",
+    "order_no": 7
+  },
+  {
+    "slug": "at-a-cafe",
+    "title_en": "At a Café",
+    "title_ko": "카페에서",
+    "category": "Food & Shopping",
+    "order_no": 8
+  },
+  {
+    "slug": "ordering-takeout",
+    "title_en": "Ordering Takeout",
+    "title_ko": "테이크아웃 주문하기",
+    "category": "Food & Shopping",
+    "order_no": 9
+  },
+  {
+    "slug": "at-the-market",
+    "title_en": "At the Market",
+    "title_ko": "시장에서",
+    "category": "Food & Shopping",
+    "order_no": 10
+  },
+  {
+    "slug": "grocery-shopping",
+    "title_en": "Grocery Shopping",
+    "title_ko": "장보기",
+    "category": "Food & Shopping",
+    "order_no": 11
+  },
+  {
+    "slug": "shopping-for-clothes",
+    "title_en": "Shopping for Clothes",
+    "title_ko": "옷 쇼핑하기",
+    "category": "Food & Shopping",
+    "order_no": 12
+  },
+  {
+    "slug": "at-home",
+    "title_en": "At Home",
+    "title_ko": "집에서",
+    "category": "Daily Life",
+    "order_no": 13
+  },
+  {
+    "slug": "morning-routine",
+    "title_en": "Morning Routine",
+    "title_ko": "아침 일과",
+    "category": "Daily Life",
+    "order_no": 14
+  },
+  {
+    "slug": "cooking",
+    "title_en": "Cooking",
+    "title_ko": "요리하기",
+    "category": "Daily Life",
+    "order_no": 15
+  },
+  {
+    "slug": "weather-seasons",
+    "title_en": "Weather & Seasons",
+    "title_ko": "날씨와 계절",
+    "category": "Daily Life",
+    "order_no": 16
+  },
+  {
+    "slug": "on-the-phone",
+    "title_en": "On the Phone",
+    "title_ko": "전화하기",
+    "category": "Daily Life",
+    "order_no": 17
+  },
+  {
+    "slug": "at-the-bank",
+    "title_en": "At the Bank",
+    "title_ko": "은행에서",
+    "category": "Daily Life",
+    "order_no": 18
+  },
+  {
+    "slug": "at-the-hospital",
+    "title_en": "At the Hospital",
+    "title_ko": "병원",
+    "category": "Health",
+    "order_no": 19
+  },
+  {
+    "slug": "at-the-pharmacy",
+    "title_en": "At the Pharmacy",
+    "title_ko": "약국",
+    "category": "Health",
+    "order_no": 20
+  },
+  {
+    "slug": "visiting-the-doctor",
+    "title_en": "Visiting the Doctor",
+    "title_ko": "의사 진료 받기",
+    "category": "Health",
+    "order_no": 21
+  },
+  {
+    "slug": "feeling-sick-emergency",
+    "title_en": "Feeling Sick & Emergency",
+    "title_ko": "몸이 아플 때와 응급 상황",
+    "category": "Health",
+    "order_no": 22
+  },
+  {
+    "slug": "exercising-health",
+    "title_en": "Exercising & Health",
+    "title_ko": "운동과 건강",
+    "category": "Health",
+    "order_no": 23
+  },
+  {
+    "slug": "at-school",
+    "title_en": "At School",
+    "title_ko": "학교에서",
+    "category": "School & Work",
+    "order_no": 24
+  },
+  {
+    "slug": "at-the-library",
+    "title_en": "At the Library",
+    "title_ko": "도서관에서",
+    "category": "School & Work",
+    "order_no": 25
+  },
+  {
+    "slug": "at-the-office",
+    "title_en": "At the Office",
+    "title_ko": "사무실에서",
+    "category": "School & Work",
+    "order_no": 26
+  },
+  {
+    "slug": "job-interview",
+    "title_en": "Job Interview",
+    "title_ko": "면접",
+    "category": "School & Work",
+    "order_no": 27
+  },
+  {
+    "slug": "at-a-meeting",
+    "title_en": "At a Meeting",
+    "title_ko": "회의에서",
+    "category": "School & Work",
+    "order_no": 28
+  },
+  {
+    "slug": "writing-emails-presentation",
+    "title_en": "Writing Emails & Presentation",
+    "title_ko": "이메일 쓰기와 발표",
+    "category": "School & Work",
+    "order_no": 29
+  },
+  {
+    "slug": "studying-english",
+    "title_en": "Studying English",
+    "title_ko": "영어 공부",
+    "category": "School & Work",
+    "order_no": 30
+  },
+  {
+    "slug": "meeting-new-friends",
+    "title_en": "Meeting New Friends",
+    "title_ko": "새로운 친구 만나기",
+    "category": "Friends & Gatherings",
+    "order_no": 31
+  },
+  {
+    "slug": "small-talk",
+    "title_en": "Small Talk",
+    "title_ko": "가벼운 대화",
+    "category": "Friends & Gatherings",
+    "order_no": 32
+  },
+  {
+    "slug": "at-a-party",
+    "title_en": "At a Party",
+    "title_ko": "파티에서",
+    "category": "Friends & Gatherings",
+    "order_no": 33
+  },
+  {
+    "slug": "birthday-celebration",
+    "title_en": "Birthday & Celebration",
+    "title_ko": "생일과 축하",
+    "category": "Friends & Gatherings",
+    "order_no": 34
+  },
+  {
+    "slug": "at-a-wedding",
+    "title_en": "At a Wedding",
+    "title_ko": "결혼식에서",
+    "category": "Friends & Gatherings",
+    "order_no": 35
+  },
+  {
+    "slug": "saying-goodbye",
+    "title_en": "Saying Goodbye",
+    "title_ko": "작별 인사",
+    "category": "Friends & Gatherings",
+    "order_no": 36
+  },
+  {
+    "slug": "hobbies-music",
+    "title_en": "Hobbies & Music",
+    "title_ko": "취미와 음악",
+    "category": "Leisure & Sports",
+    "order_no": 37
+  },
+  {
+    "slug": "movies-tv",
+    "title_en": "Movies & TV",
+    "title_ko": "영화와 TV",
+    "category": "Leisure & Sports",
+    "order_no": 38
+  },
+  {
+    "slug": "playing-sports",
+    "title_en": "Playing Sports",
+    "title_ko": "운동하기",
+    "category": "Leisure & Sports",
+    "order_no": 39
+  },
+  {
+    "slug": "at-the-beach",
+    "title_en": "At the Beach",
+    "title_ko": "해변에서",
+    "category": "Leisure & Sports",
+    "order_no": 40
+  },
+  {
+    "slug": "camping-hiking",
+    "title_en": "Camping & Hiking",
+    "title_ko": "캠핑과 등산",
+    "category": "Leisure & Sports",
+    "order_no": 41
+  },
+  {
+    "slug": "winter-activities",
+    "title_en": "Winter Activities",
+    "title_ko": "겨울 활동",
+    "category": "Leisure & Sports",
+    "order_no": 42
+  },
+  {
+    "slug": "at-the-post-office",
+    "title_en": "At the Post Office",
+    "title_ko": "우체국에서",
+    "category": "Services & Culture",
+    "order_no": 43
+  },
+  {
+    "slug": "at-the-hair-salon",
+    "title_en": "At the Hair Salon",
+    "title_ko": "미용실에서",
+    "category": "Services & Culture",
+    "order_no": 44
+  },
+  {
+    "slug": "calling-for-help",
+    "title_en": "Calling for Help",
+    "title_ko": "도움을 요청할 때",
+    "category": "Services & Culture",
+    "order_no": 45
+  },
+  {
+    "slug": "at-the-museum",
+    "title_en": "At the Museum",
+    "title_ko": "박물관에서",
+    "category": "Services & Culture",
+    "order_no": 46
+  },
+  {
+    "slug": "at-the-zoo-aquarium",
+    "title_en": "At the Zoo & Aquarium",
+    "title_ko": "동물원과 아쿠아리움에서",
+    "category": "Services & Culture",
+    "order_no": 47
+  },
+  {
+    "slug": "at-the-theme-park",
+    "title_en": "At the Theme Park",
+    "title_ko": "테마파크에서",
+    "category": "Services & Culture",
+    "order_no": 48
+  },
+  {
+    "slug": "at-the-gym",
+    "title_en": "At the Gym",
+    "title_ko": "헬스장에서",
+    "category": "Services & Culture",
+    "order_no": 49
+  },
+  {
+    "slug": "countries-of-the-world",
+    "title_en": "Countries of the World",
+    "title_ko": "세계의 나라들",
+    "category": "World & Other",
+    "order_no": 50
+  },
+  {
+    "slug": "animals-and-pets",
+    "title_en": "Animals and Pets",
+    "title_ko": "동물과 반려동물",
+    "category": "World & Other",
+    "order_no": 51
+  },
+  {
+    "slug": "nature-environment",
+    "title_en": "Nature & Environment",
+    "title_ko": "자연과 환경",
+    "category": "World & Other",
+    "order_no": 52
+  },
+  {
+    "slug": "technology-social-media",
+    "title_en": "Technology & Social Media",
+    "title_ko": "기술과 소셜 미디어",
+    "category": "World & Other",
+    "order_no": 53
+  },
+  {
+    "slug": "traveling-abroad-culture",
+    "title_en": "Traveling Abroad & Culture",
+    "title_ko": "해외 여행과 문화",
+    "category": "World & Other",
+    "order_no": 54
+  },
+  {
+    "slug": "science-space",
+    "title_en": "Science & Space",
+    "title_ko": "과학과 우주",
+    "category": "World & Other",
+    "order_no": 55
+  },
+  {
+    "slug": "art-history",
+    "title_en": "Art & History",
+    "title_ko": "예술과 역사",
+    "category": "World & Other",
+    "order_no": 56
+  },
+  {
+    "slug": "future-plans-dreams",
+    "title_en": "Future Plans & Dreams",
+    "title_ko": "미래 계획과 꿈",
+    "category": "World & Other",
+    "order_no": 57
+  },
+  {
+    "slug": "making-plans-with-friends",
+    "title_en": "Making Plans with Friends",
+    "title_ko": "친구와 약속하기",
+    "category": "World & Other",
+    "order_no": 58
+  },
+  {
+    "slug": "daily-conversations",
+    "title_en": "Daily Conversations",
+    "title_ko": "일상 대화",
+    "category": "World & Other",
+    "order_no": 59
+  },
+  {
+    "slug": "asking-for-help",
+    "title_en": "Asking for Help",
+    "title_ko": "도움 요청하기",
+    "category": "World & Other",
+    "order_no": 60
+  }
+]
